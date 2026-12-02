@@ -57,4 +57,19 @@ De afgelopen weken zal het je vast niet ontgaan zijn: deze sport is weer helemaa
 
 **FLUNKYBAL-SPELREGELS**
 
-1.
+**De opstelling**
+Twee gelijkwaardige teams staan tegenover elkaar op 10 tot 15 meter afstand.In het midden staat een flesje als mikpunt. Iedere speler heeft een eigen drankje voor zich staan.
+
+**Spelverloop**
+
+* De teams gooien om de beurt de bal richting het flesje.
+* Valt de fles in het midden om? Dan mag het werpende team beginnen met de eigen flesjes leeg drinken.
+* Het andere team haalt de bal op en zet de fles in het midden rechtop.
+* Zodra de bal terug is, roept het team STOP. Het andere team stopt onmiddellijk, vervolgens is het andere team aan de beurt.
+* Zijn de flesjes allemaal op? Dan heeft dat team gewonnen!
+
+*De kleine lettertjes*
+
+* *Integriteit boven alles: Valsspelen wordt niet gewaardeerd. De beschuldigingen zullen op luid volume over het veld te horen zijn.*
+* *Is je flesje zogenaamd leeg? Eerst voelen, dan geloven! Wordt er ook maar één druppel geconstateerd, dan wijst de scheidsrechter de speler een nieuw flesje toe.*
+* *Geen balgevoel? Mocht je een über-scoutingteam zijn dat de basale balvaardigheden niet bezit, dan is het te hopen dat het andere team meer ervaring heeft. Zijn beide teams even talentloos? Dan mogen de regels per worp creatiever worden geïnterpreteerd.*

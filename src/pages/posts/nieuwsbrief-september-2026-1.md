@@ -56,3 +56,5 @@ En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een
 De afgelopen weken zal het je vast niet ontgaan zijn: deze sport is weer helemaal teruggekeerd binnen de U.F.O.-stam! Het heeft misschien iets weg van ‘Vette Haas’ en andere bekende scoutingspellen, maar vergis je niet: het is zoveel meer dan dat. Het draait om integriteit, snelheid, hand-oogcoördinatie, balgevoel en tactisch inzicht. Ben jij komende week bij een van de opkomsten? Zorg dan dat je goed bent ingelezen op alle regels!
 
 **FLUNKYBAL-SPELREGELS**
+
+1.

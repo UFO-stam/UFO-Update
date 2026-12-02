@@ -44,3 +44,7 @@ De U.F.O.-stam is natuurlijk uniek in haar manier van doen, maar studenten­scou
 En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een gokje en maak je klaar voor een avond vol gezelligheid, ontmoetingen en natuurlijk een flinke dosis glamour.
 
 20 februari zet het in de agenda, want dit wil je niet missen!
+
+
+
+<p class="cite">Door Rose Jansen</p>

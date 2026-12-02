@@ -43,20 +43,6 @@ https://www.youtube.com/watch?v=rAQVyZXCoyk
 
 ![Foto collage Winterkamp](/uploads/collage-winterkamp.png "Foto collage Winterkamp")
 
-## **Aankondiging SSN Gala**✨
-
-<p class="cite">Door Rose Jansen</p>
-
-Misschien heb je het al voorbij zien komen op onze socials of zelfs in de groepsapp: Het SSN gala komt naar Utrecht! Maar waar staat dat SSN eigenlijk voor? Studenten Scouting Nederland! 
-
-De U.F.O.-stam is natuurlijk uniek in haar manier van doen, maar studenten­scouting is veel groter dan alleen onze eigen groep. Door heel Nederland zijn er studentenscoutinggroepen aangesloten bij SSN. En dit jaar hebben wij de eer om het jaarlijkse SSN Gala te hosten! 🥂 Een mooie kans om niet alleen met onze eigen stam een feestje te bouwen, maar ook kennis te maken met scouts uit andere steden en van groepen. Wie weet kom je elkaar later in het jaar weer tegen tijdens een van de Studenten Scouting Weekenden! 
-
-En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een gokje en maak je klaar voor een avond vol gezelligheid, ontmoetingen en natuurlijk een flinke dosis glamour.
-
-20 februari zet het in de agenda, want dit wil je niet missen!
-
-
-
 
 
 ## FLUNKYBAL IS TERUG! 🏐
@@ -64,8 +50,6 @@ En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een
 <p class="cite">Door Rose Jansen</p>
 
 De afgelopen weken zal het je vast niet ontgaan zijn: deze sport is weer helemaal teruggekeerd binnen de U.F.O.-stam! Het heeft misschien iets weg van ‘Vette Haas’ en andere bekende scoutingspellen, maar vergis je niet: het is zoveel meer dan dat. Het draait om integriteit, snelheid, hand-oogcoördinatie, balgevoel en tactisch inzicht. Ben jij komende week bij een van de opkomsten? Zorg dan dat je goed bent ingelezen op alle regels!
-
-
 
 ![Flunkybal](/uploads/a6305447.jpg "Flunkybal")
 
@@ -87,3 +71,17 @@ Twee gelijkwaardige teams staan tegenover elkaar op 10 tot 15 meter afstand.In h
 * *Integriteit boven alles: Valsspelen wordt niet gewaardeerd. De beschuldigingen zullen op luid volume over het veld te horen zijn.*
 * *Is je flesje zogenaamd leeg? Eerst voelen, dan geloven! Wordt er ook maar één druppel geconstateerd, dan wijst de scheidsrechter de speler een nieuw flesje toe.*
 * *Geen balgevoel? Mocht je een über-scoutingteam zijn dat de basale balvaardigheden niet bezit, dan is het te hopen dat het andere team meer ervaring heeft. Zijn beide teams even talentloos? Dan mogen de regels per worp creatiever worden geïnterpreteerd.*
+
+
+
+## **Aankondiging SSN Gala**✨
+
+<p class="cite">Door Rose Jansen</p>
+
+Misschien heb je het al voorbij zien komen op onze socials of zelfs in de groepsapp: Het SSN gala komt naar Utrecht! Maar waar staat dat SSN eigenlijk voor? Studenten Scouting Nederland! 
+
+De U.F.O.-stam is natuurlijk uniek in haar manier van doen, maar studenten­scouting is veel groter dan alleen onze eigen groep. Door heel Nederland zijn er studentenscoutinggroepen aangesloten bij SSN. En dit jaar hebben wij de eer om het jaarlijkse SSN Gala te hosten! 🥂 Een mooie kans om niet alleen met onze eigen stam een feestje te bouwen, maar ook kennis te maken met scouts uit andere steden en van groepen. Wie weet kom je elkaar later in het jaar weer tegen tijdens een van de Studenten Scouting Weekenden! 
+
+En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een gokje en maak je klaar voor een avond vol gezelligheid, ontmoetingen en natuurlijk een flinke dosis glamour.
+
+20 februari zet het in de agenda, want dit wil je niet missen!

@@ -43,9 +43,9 @@ Aankondiging SSN Gala✨
 
 <p class="cite">Door Rose Jansen</p>
 
-Misschien heb je het al voorbij zien komen op onze socials of zelfs in de groepsapp: Het SSN gala komt naar Utrecht! Maar waar staat dat eigenlijk voor? SSN staat voor Studenten Scouting Nederland.
+Misschien heb je het al voorbij zien komen op onze socials of zelfs in de groepsapp: Het SSN gala komt naar Utrecht! Maar waar staat dat SSN eigenlijk voor? Studenten Scouting Nederland!
 
-En wat een gala is weten we denk ik wel ;) De U.F.O.-stam is natuurlijk uniek in haar eigen manier van doen, maar studenten­scouting is veel groter dan alleen onze eigen groep. Door heel Nederland zijn er studentenscoutinggroepen aangesloten bij SSN. En dit jaar hebben wij de eer om het jaarlijkse SSN Gala te hosten! 🥂 Een mooie kans om niet alleen met je eigen stam een feestje te bouwen, maar ook kennis te maken met scouts uit andere steden en groepen. Wie weet kom je elkaar later in het jaar weer tegen tijdens een van de Studenten Scouting Weekenden!
+De U.F.O.-stam is natuurlijk uniek in haar manier van doen, maar studenten­scouting is veel groter dan alleen onze eigen groep. Door heel Nederland zijn er studentenscoutinggroepen aangesloten bij SSN. En dit jaar hebben wij de eer om het jaarlijkse SSN Gala te hosten! 🥂 Een mooie kans om niet alleen met onze eigen stam een feestje te bouwen, maar ook kennis te maken met scouts uit andere steden en van groepen. Wie weet kom je elkaar later in het jaar weer tegen tijdens een van de Studenten Scouting Weekenden! 
 
 En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een gokje en maak je klaar voor een avond vol gezelligheid, ontmoetingen en natuurlijk een flinke dosis glamour.
 

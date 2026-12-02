@@ -6,6 +6,16 @@ authors:
   - floris
 type: post
 ---
+## Bericht vanuit bestuur 9
+
+Liefste vriendin/maatje/geheime crush/aartsvijand 
+
+Dinsdagavond 15 december  ben je welkom om deel te mogen nemen aan een legendarisch FEESTMAALTJE! Het thema voor dit prachtdiner is classy chique dus trek vooral je mooiste outfit aan die al het hele jaar in je kast aan het wachten is op dit perfecte moment. En anders hopen wij de meest verschrikkelijke kersttrui ooit te zien (verschil moet er wezen.) Bereid je voor op het leukste feestdiner van je leven. Jij bent speciaal en +1 zijn NIET welkom. 
+
+Ps. Flappie staat niet op het menu😉
+
+Groetjesssss bestuur 9
+
 ## N=1, Algoritme
 
 *‘N=1’ is een opiniestuk waarin Floris zijn ongefilterde mening geeft over een onderwerp dat hem die periode na aan het hart ligt. De term ‘N=’ is de onderzoeksterm voor de steekproefgrootte en geeft binnen deze rubriek aan dat de uitslag gebaseerd is op de hersenspinsels van Floris. Er kunnen geen rechten aan de uitspraken worden ontleend, ik doe ook maar wat.*

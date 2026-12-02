@@ -22,8 +22,6 @@ Het is eigenlijk best bijzonder hoe een woord in ruim duizend jaar tijd kan vera
 
 Wat wel nog een eervolle vermelding waard is, is dat een algoritme niet overeenkomt met AI. Een algoritme is in de basis nog steeds gewoon een dom, vastgelegd stappenplan dat blind uitvoert wat er op het lijstje staat. Pas op het moment dat de computer zelf zijn eigen recepten begint te verzinnen door nieuwe ingrediënten te hallucineren, begeven we ons op een heel ander terrein. Maar zolang mijn eigen kookalgoritme niet verder komt dan een simpel pannetje pasta, maak ik me daar nog niet zo druk om.
 
-
-
 ## Winterkamp
 
 <p class="cite">Door Stijn de Wit en Rosanne Wormgoor</p>
@@ -32,3 +30,7 @@ Afgelopen maand vond winterkamp plaats. Het was een eindje rijden naar het hoge 
 
 \
 https://www.youtube.com/watch?v=rAQVyZXCoyk
+
+
+
+![Foto collage Winterkamp](/uploads/collage-winterkamp.png "Foto collage Winterkamp")

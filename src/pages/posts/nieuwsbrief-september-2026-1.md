@@ -1,0 +1,87 @@
+---
+title: Nieuwsbrief, December 2026
+description: Brrr, wat koud
+date: 2026-11-24
+authors:
+  - floris
+type: post
+---
+## Bericht vanuit bestuur 9
+
+Liefste vriendin/maatje/geheime crush/aartsvijand 
+
+Dinsdagavond 15 december  ben je welkom om deel te mogen nemen aan een legendarisch FEESTMAALTJE! Het thema voor dit prachtdiner is classy chique dus trek vooral je mooiste outfit aan die al het hele jaar in je kast aan het wachten is op dit perfecte moment. En anders hopen wij de meest verschrikkelijke kersttrui ooit te zien (verschil moet er wezen.) Bereid je voor op het leukste feestdiner van je leven. Jij bent speciaal en +1 zijn NIET welkom. 
+
+Ps. Flappie staat niet op het menu😉
+
+Groetjesssss bestuur 9
+
+## N=1, Algoritme
+
+*‘N=1’ is een opiniestuk waarin Floris zijn ongefilterde mening geeft over een onderwerp dat hem die periode na aan het hart ligt. De term ‘N=’ is de onderzoeksterm voor de steekproefgrootte en geeft binnen deze rubriek aan dat de uitslag gebaseerd is op de hersenspinsels van Floris. Er kunnen geen rechten aan de uitspraken worden ontleend, ik doe ook maar wat.*
+
+Als je tegenwoordig het woord 'algoritme' laat vallen op een verjaardag of bij het koffiezetapparaat, zie je mensen direct een beetje ongemakkelijk kijken. Het woord heeft de laatste jaren een behoorlijk duistere lading gekregen. We gebruiken het bijna altijd als de grote, onzichtbare boeman. "Het algoritme weet alles van me", "Ik zit vast in mijn eigen bubbel door het algoritme", of die ene keer dat je per ongeluk iets te lang naar een filmpje van een dansende AI-kat kijkt en je hele tijdlijn de rest van de week alleen nog maar uit AI-gegenereerde slop bestaat.
+
+Toch is het best grappig als je kijkt naar wat het woord nou eigenlijk echt betekent. In de kern is een algoritme namelijk helemaal niet zo spannend. De letterlijke betekenis is niets meer dan een reeks instructies die je stap voor stap volgt om een bepaald probleem op te lossen of een doel te bereiken. Kortom: een veredeld stappenplan, net zoals een hiketocht.
+
+Maar waar komt die dure term dan eigenlijk vandaan? Daarvoor moeten we een flink stuk terug de geschiedenisboeken in, helemaal naar het Bagdad van de 9e eeuw. Daar leefde een Perzische wiskundige met de naam Muhammad ibn Musa al-Khwarizmi. Deze man schreef rond het jaar 820 een boek over rekenen met Indiase en Arabische cijfers. Hierin kwamen de getallen 0 tot en met 9 voor die wij vandaag de dag nog steeds gebruiken. Toen zijn werk een paar honderd jaar later in het Latijn werd vertaald, vonden de Europeanen zijn naam blijkbaar lastig uit te spreken, dus verbasterden ze 'al-Khwarizmi' maar gewoon tot *Algoritmi*. Zo werd zijn naam synoniem voor het stap voor stap oplossen van rekensommen. Leuk extra feitje voor bij de borrel: hij is ook de man aan wie we het woord 'algebra' te danken hebben.
+
+Het mooiste van dit alles is dat we in het dagelijks leven continu algoritmes gebruiken, zonder dat we er ook maar één seconde bij stilstaan. Het allerbekendste en meest gebruikte algoritme ter wereld staat namelijk niet op een server van Google of TikTok, maar komt voor in de keuken. Een kookrecept is letterlijk het schoolvoorbeeld van een algoritme. Je hebt een input (een ui, een pak pasta en tomatensaus), je volgt een strikte reeks instructies (snipper de ui, kook het water, bak het gehakt rul) en als je geen stap overslaat, krijg je een voorspelbare output: een bord eten. Hetzelfde geldt trouwens voor het strikken van je veters of het in elkaar zetten van een IKEA-kast. Al geeft dat laatste algoritme bij mij als extra output dat ik een schroefje over heb, erg frustrerend.
+
+Het is eigenlijk best bijzonder hoe een woord in ruim duizend jaar tijd kan veranderen. Van de naam van een slimme Perzische wiskundige, naar een simpel stappenplan voor een pannetje macaroni, tot de grote digitale vijand waar we allemaal een beetje huiverig voor zijn. Natuurlijk zijn de berekeningen achter social media tegenwoordig een tikkeltje complexer dan het koken van een eitje, maar het basisprincipe blijft exact hetzelfde.
+
+Wat wel nog een eervolle vermelding waard is, is dat een algoritme niet overeenkomt met AI. Een algoritme is in de basis nog steeds gewoon een dom, vastgelegd stappenplan dat blind uitvoert wat er op het lijstje staat. Pas op het moment dat de computer zelf zijn eigen recepten begint te verzinnen door nieuwe ingrediënten te hallucineren, begeven we ons op een heel ander terrein. Maar zolang mijn eigen kookalgoritme niet verder komt dan een simpel pannetje pasta, maak ik me daar nog niet zo druk om.
+
+## Winterkamp
+
+<p class="cite">Door Stijn de Wit en Rosanne Wormgoor</p>
+
+Afgelopen maand vond winterkamp plaats. Het was een eindje rijden naar het hoge Noorden, want ze moesten helemaal in Groningen zijn voor het Martini stamfeest. Hieronder vind je een mooie compilatie van het kamp. Bedankt aan Rosanne voor het fotograferen en Stijn aan het maken van de video. 
+
+\
+https://www.youtube.com/watch?v=rAQVyZXCoyk
+
+![Foto collage Winterkamp](/uploads/collage-winterkamp.png "Foto collage Winterkamp")
+
+
+
+## FLUNKYBAL IS TERUG! 🏐
+
+<p class="cite">Door Rose Jansen</p>
+
+De afgelopen weken zal het je vast niet ontgaan zijn: deze sport is weer helemaal teruggekeerd binnen de U.F.O.-stam! Het heeft misschien iets weg van ‘Vette Haas’ en andere bekende scoutingspellen, maar vergis je niet: het is zoveel meer dan dat. Het draait om integriteit, snelheid, hand-oogcoördinatie, balgevoel en tactisch inzicht. Ben jij komende week bij een van de opkomsten? Zorg dan dat je goed bent ingelezen op alle regels!
+
+![Flunkybal](/uploads/a6305447.jpg "Flunkybal")
+
+**FLUNKYBAL-SPELREGELS**
+
+**De opstelling**
+Twee gelijkwaardige teams staan tegenover elkaar op 10 tot 15 meter afstand.In het midden staat een flesje als mikpunt. Iedere speler heeft een eigen drankje voor zich staan.
+
+**Spelverloop**
+
+* De teams gooien om de beurt de bal richting het flesje.
+* Valt de fles in het midden om? Dan mag het werpende team beginnen met de eigen flesjes leeg drinken.
+* Het andere team haalt de bal op en zet de fles in het midden rechtop.
+* Zodra de bal terug is, roept het team STOP. Het andere team stopt onmiddellijk, vervolgens is het andere team aan de beurt.
+* Zijn de flesjes allemaal op? Dan heeft dat team gewonnen!
+
+*De kleine lettertjes*
+
+* *Integriteit boven alles: Valsspelen wordt niet gewaardeerd. De beschuldigingen zullen op luid volume over het veld te horen zijn.*
+* *Is je flesje zogenaamd leeg? Eerst voelen, dan geloven! Wordt er ook maar één druppel geconstateerd, dan wijst de scheidsrechter de speler een nieuw flesje toe.*
+* *Geen balgevoel? Mocht je een über-scoutingteam zijn dat de basale balvaardigheden niet bezit, dan is het te hopen dat het andere team meer ervaring heeft. Zijn beide teams even talentloos? Dan mogen de regels per worp creatiever worden geïnterpreteerd.*
+
+
+
+## **Aankondiging SSN Gala**✨
+
+<p class="cite">Door Rose Jansen</p>
+
+Misschien heb je het al voorbij zien komen op onze socials of zelfs in de groepsapp: Het SSN gala komt naar Utrecht! Maar waar staat dat SSN eigenlijk voor? Studenten Scouting Nederland! 
+
+De U.F.O.-stam is natuurlijk uniek in haar manier van doen, maar studenten­scouting is veel groter dan alleen onze eigen groep. Door heel Nederland zijn er studentenscoutinggroepen aangesloten bij SSN. En dit jaar hebben wij de eer om het jaarlijkse SSN Gala te hosten! 🥂 Een mooie kans om niet alleen met onze eigen stam een feestje te bouwen, maar ook kennis te maken met scouts uit andere steden en van groepen. Wie weet kom je elkaar later in het jaar weer tegen tijdens een van de Studenten Scouting Weekenden! 
+
+En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een gokje en maak je klaar voor een avond vol gezelligheid, ontmoetingen en natuurlijk een flinke dosis glamour.
+
+20 februari zet het in de agenda, want dit wil je niet missen!

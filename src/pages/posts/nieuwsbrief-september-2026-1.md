@@ -15,6 +15,18 @@ type: post
 
 <p class="cite">Door Rosanne Wormgoor</p>
 
+We zijn aangekomen bij de laatste nieuwsbrief van 2026! Dat betekent dat ons eerste jaar erop zit, waarin we een heel jaar lang nieuwsbrieven hebben gemaakt. In deze nieuwsbrief lees je ‘Wist je datjes’ van Rose, een ‘N=1’ van Floris en kun je genieten van een video en collage. De foto's zijn gemaakt door Rosanne, de collage door Rose en de video door Stijn. Verder vind je natuurlijk een puzzel, de agenda, de verjaardagen en een afsluiting. En uiteraard beginnen we de nieuwsbrief weer met een terugblik. 
+
+De laatste opkomst van oktober stond in het teken van de commissiemarkt. Deze markt is bedoeld voor commissies die op zoek zijn naar nieuwe aanwas. Maar of je nu wel of geen nieuwe leden nodig had, vanuit iedere commissie moest er een presentatie gegeven worden. 
+
+Op 3 november was het tijd voor een DnD-opkomst. Persoonlijk had ik nog nooit DnD gespeeld, dus voor mij was het allemaal nieuw. Ik sloot aan bij de tafel van Jelte, maar je kon ook aanschuiven bij Robbe, Ivar of Tom V. Heel veel snapte ik in eerste instantie niet van de regels, maar ik heb ontdekt dat het ook gewoon veel improviseren en creatief nadenken is. Het is niet helemaal mijn ding, maar volgens mij hebben veel anderen er wel van genoten en dat is natuurlijk het belangrijkste! 
+
+De week erop vond de installatie plaats. Zoals altijd deden de raketjes er weer langer over dan eigenlijk zou moeten, maar uiteindelijk hebben ze het toch echt gehaald. Onderweg moesten ze langs verschillende posten en eenmaal bij het gebouw aangekomen, moesten ze eerst nog een potje flunkyball spelen voordat ze daadwerkelijk geïnstalleerd werden. Binnen heeft het bestuur ze vervolgens op de officiële manier geïnstalleerd. 
+
+Op 17 november was het tijd voor een kookopkomst, georganiseerd door de ReceptCie. Er werden verschillende toetjes en hoofdgerechten gemaakt. Vooraf kreeg iedereen een kopje soep om de honger te stillen en de tijd tot de gerechten klaar waren te overbruggen. Dat was ook wel nodig, want het duurde inderdaad even. Gelukkig waren de gerechten uiteindelijk erg goed gelukt! 
+
+Tijdens de laatste opkomst van november was het tijd voor onze eerste AV vanuit bestuur negen. Deze AV was ingelast omdat de begroting opnieuw goedgekeurd moest worden en er een KasCo-lid ingestemd moest worden. Uiteindelijk zijn er zelfs twee leden ingestemd: Noe en Marijn. Gefeliciteerd! Ook de nieuwe begroting is goedgekeurd. Eigenlijk is het enige wat veranderd is dat iedereen meer geld heeft gekregen, en dat is natuurlijk alleen maar positief. 
+
 ## Bericht vanuit bestuur 9
 
 Liefste vriendin/maatje/geheime crush/aartsvijand 

@@ -25,23 +25,25 @@ Op 3 november was het tijd voor een DnD-opkomst. Persoonlijk had ik nog nooit Dn
 
 De week erop vond de installatie plaats. Zoals altijd deden de Raketjes er weer langer over dan eigenlijk zou moeten, maar uiteindelijk hebben ze het toch echt gehaald. Onderweg moesten ze langs verschillende posten en eenmaal bij het gebouw aangekomen, moesten ze eerst nog een potje flunkyball spelen voordat ze daadwerkelijk geïnstalleerd werden. Binnen heeft het bestuur ze vervolgens op de officiële manier geïnstalleerd. 
 
-![Kookopkomst](/uploads/dscn0196.jpg "Kookopkomst")
+![Installatie](/uploads/a6305550.jpg "Installatie")
 
 Op 17 november was het tijd voor een kookopkomst, georganiseerd door de ReceptCie. Er werden verschillende toetjes en hoofdgerechten gemaakt. Vooraf kreeg iedereen een kopje soep om de honger te stillen en de tijd tot de gerechten klaar waren te overbruggen. Dat was ook wel nodig, want het duurde inderdaad even. Gelukkig waren de gerechten uiteindelijk erg goed gelukt! 
 
-![Installatie](/uploads/a6305550.jpg "Installatie")
+![Kookopkomst](/uploads/dscn0196.jpg "Kookopkomst")
 
 Tijdens de laatste opkomst van november was het tijd voor onze eerste AV vanuit bestuur negen. Deze AV was ingelast omdat de begroting opnieuw goedgekeurd moest worden en er een KasCo-lid ingestemd moest worden. Uiteindelijk zijn er zelfs twee leden ingestemd: Noe en Marijn. Gefeliciteerd! Ook de nieuwe begroting is goedgekeurd. Eigenlijk is het enige wat veranderd is dat iedereen meer geld heeft gekregen, en dat is natuurlijk alleen maar positief. Na de AV hebben de Nova's nog een leuke knutselborrel georganiseerd. Je kon onder andere een slinger maken, kleien en een kerstster maken. 
 
 ## Bericht vanuit bestuur 9
 
-Liefste vriendin/maatje/geheime crush/aartsvijand 
+Liefste vriendin/maatje/geheime crush/aartsvijand,
 
-Dinsdagavond 15 december  ben je welkom om deel te mogen nemen aan een legendarisch FEESTMAALTJE! Het thema voor dit prachtdiner is classy chique dus trek vooral je mooiste outfit aan die al het hele jaar in je kast aan het wachten is op dit perfecte moment. En anders hopen wij de meest verschrikkelijke kersttrui ooit te zien (verschil moet er wezen.) Bereid je voor op het leukste feestdiner van je leven. Jij bent speciaal en +1 zijn NIET welkom. 
+Dinsdagavond 15 december ben je welkom om deel te nemen aan een legendarisch FEESTMAALTJE! Het thema voor dit prachtdiner is classy chique dus trek vooral je mooiste outfit aan die al het hele jaar in je kast hangt te wachten op dit perfecte moment. Of we hopen natuurlijk de meest verschrikkelijke kersttrui ooit te zien (verschil moet er wezen). Bereid je voor op het leukste feestdiner van je leven. Jij bent speciaal en een +1 is NIET welkom. 
 
-Ps. Flappie staat niet op het menu😉
+PS Flappie staat niet op het menu.😉
 
-Groetjesssss bestuur 9
+Groetjesssss,
+
+Bestuur 9
 
 ## N=1, Algoritme
 

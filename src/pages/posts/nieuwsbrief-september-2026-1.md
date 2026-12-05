@@ -29,6 +29,8 @@ De week erop vond de installatie plaats. Zoals altijd deden de Raketjes er weer 
 
 Op 17 november was het tijd voor een kookopkomst, georganiseerd door de ReceptCie. Er werden verschillende toetjes en hoofdgerechten gemaakt. Vooraf kreeg iedereen een kopje soep om de honger te stillen en de tijd tot de gerechten klaar waren te overbruggen. Dat was ook wel nodig, want het duurde inderdaad even. Gelukkig waren de gerechten uiteindelijk erg goed gelukt! 
 
+![]()
+
 Tijdens de laatste opkomst van november was het tijd voor onze eerste AV vanuit bestuur negen. Deze AV was ingelast omdat de begroting opnieuw goedgekeurd moest worden en er een KasCo-lid ingestemd moest worden. Uiteindelijk zijn er zelfs twee leden ingestemd: Noe en Marijn. Gefeliciteerd! Ook de nieuwe begroting is goedgekeurd. Eigenlijk is het enige wat veranderd is dat iedereen meer geld heeft gekregen, en dat is natuurlijk alleen maar positief. Na de AV hebben de Nova's nog een leuke knutselborrel georganiseerd. Je kon onder andere een slinger maken, kleien en een kerstster maken. 
 
 ## Bericht vanuit bestuur 9

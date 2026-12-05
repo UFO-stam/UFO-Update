@@ -4,8 +4,17 @@ description: Brrr, wat koud
 date: 2026-11-24
 authors:
   - floris
+  - rosanne
+  - rose
+  - stijn
 type: post
 ---
+
+
+## Inleiding
+
+<p class="cite">Door Rosanne Wormgoor</p>
+
 ## Bericht vanuit bestuur 9
 
 Liefste vriendin/maatje/geheime crush/aartsvijand 
@@ -17,6 +26,8 @@ Ps. Flappie staat niet op het menu😉
 Groetjesssss bestuur 9
 
 ## N=1, Algoritme
+
+<p class="cite">Door Floris Meester</p>
 
 *‘N=1’ is een opiniestuk waarin Floris zijn ongefilterde mening geeft over een onderwerp dat hem die periode na aan het hart ligt. De term ‘N=’ is de onderzoeksterm voor de steekproefgrootte en geeft binnen deze rubriek aan dat de uitslag gebaseerd is op de hersenspinsels van Floris. Er kunnen geen rechten aan de uitspraken worden ontleend, ik doe ook maar wat.*
 
@@ -42,8 +53,6 @@ Afgelopen maand vond winterkamp plaats. Het was een eindje rijden naar het hoge 
 https://www.youtube.com/watch?v=rAQVyZXCoyk
 
 ![Foto collage Winterkamp](/uploads/collage-winterkamp.png "Foto collage Winterkamp")
-
-
 
 ## FLUNKYBAL IS TERUG! 🏐
 
@@ -71,8 +80,6 @@ Twee gelijkwaardige teams staan tegenover elkaar op 10 tot 15 meter afstand.In h
 * *Integriteit boven alles: Valsspelen wordt niet gewaardeerd. De beschuldigingen zullen op luid volume over het veld te horen zijn.*
 * *Is je flesje zogenaamd leeg? Eerst voelen, dan geloven! Wordt er ook maar één druppel geconstateerd, dan wijst de scheidsrechter de speler een nieuw flesje toe.*
 * *Geen balgevoel? Mocht je een über-scoutingteam zijn dat de basale balvaardigheden niet bezit, dan is het te hopen dat het andere team meer ervaring heeft. Zijn beide teams even talentloos? Dan mogen de regels per worp creatiever worden geïnterpreteerd.*
-
-
 
 ## **Aankondiging SSN Gala**✨
 

@@ -1,16 +1,15 @@
 ---
 title: Nieuwsbrief, December 2026
 description: Brrr, wat koud
-date: 2026-11-24
+date: 2026-12-07
 authors:
   - floris
   - rosanne
   - rose
   - stijn
-type: post
+  - maarten
+type: nieuwsbrief
 ---
-
-
 ## Inleiding
 
 <p class="cite">Door Rosanne Wormgoor</p>
@@ -112,3 +111,40 @@ De U.F.O.-Stam is natuurlijk uniek in haar manier van doen, maar studenten­scou
 En het thema dit jaar? CASINO! 🎲 Trek je mooiste outfit uit de kast, waag een gokje en maak je klaar voor een avond vol gezelligheid, ontmoetingen en natuurlijk een flinke dosis glamour.
 
 Zet 20 februari in de agenda, want dit wil je niet missen!
+
+## Verjaardagen
+
+<p class="cite">Door Maarten</p>
+
+Weer terug van weg geweest, deze periode zijn de volgende mensen jarig:
+
+**Nina Oude Lansink** wordt op **7 december** 25 jaartjes!\
+**Floris Meester** is een dag later op **8 december** een hele 29 jaartjes!\
+**Mar Koper** is op **18 december** 25 jaartjes!\
+**Jochem Paardekooper** is op **24 december** 31 jaartjes!\
+**Ik** ben ook op **24 december** jarig en wordt 27 jaartjes!\
+**Ivan de Wolf** is **31 december** wel 29 jaar jaartjes oud!
+
+## Agenda
+
+Van 8 december tot en met 5 januari.
+
+
+| **Datum** | **Welke stam** | **Wat gaan we doen?**   |
+| --------- | -------------- | ----------------------- |
+| 8 dec     | Student/Alumni | Silent diner borrel     |
+| 10 dec    | Student        | Commissieraad           |
+| 15 dec    | Student        | Kerstdiner              |
+| 17 dec    | Alumni         | Opkomst                 |
+| 22 dec    | Student/Alumni | Presentatie borrel      |
+| 29 dec    | Student        | (Kerstvakantie) Opkomst |
+| 31 dec    | Student        | Nieuwjaarfeest          |
+| 31 dec    | Alumni         | Oud & Nieuw fissa       |
+| 5 jan     | Student/Alumni | KOTS borrel             |
+
+
+## Afsluiting
+
+<p class="cite">Door Maarten</p>
+
+Wat een geweldige nieuwsbrief om de decembermaand mee door te komen! Kwam je al helemaal in de sfeer door het thema van deze editie? Al je ideeën voor het nieuwe jaar mogen uiteraard in onze inbox ontvangen worden! Als we geen thema-ideeën ontvangen, dan wordt het thema van komende maand ‘Winterslaap’, want daar heb ik persoonlijk wel behoefte aan.

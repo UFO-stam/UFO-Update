@@ -1,0 +1,68 @@
+<style>
+	.snow-layer {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		overflow: hidden;
+		pointer-events: none;
+		z-index: 99999;
+	}
+
+	.snow-flake {
+		position: absolute;
+		top: -20px;
+		background: #fff;
+		border-radius: 50%;
+		box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+		animation-name: snowfall;
+		animation-timing-function: linear;
+		animation-iteration-count: 1;
+		animation-fill-mode: forwards;
+	}
+
+	@keyframes snowfall {
+		0% {
+			transform: translate(0, 0);
+		}
+		100% {
+			transform: translate(var(--drift), calc(100vh + 40px));
+		}
+	}
+</style>
+<script>
+	(function startSnow() {
+		if (!document.body) {
+			window.addEventListener('DOMContentLoaded', startSnow);
+			return;
+		}
+
+		const layer = document.createElement('div');
+		layer.className = 'snow-layer';
+		let maxTime = 0;
+
+		for (let i = 0; i < 80; i++) {
+			const f = document.createElement('div');
+			f.className = 'snow-flake';
+
+			const size = 4 + Math.random() * 6;
+			const duration = 4 + Math.random() * 4;
+			const delay = Math.random() * 3;
+			if (duration + delay > maxTime) maxTime = duration + delay;
+
+			f.style.width = size + 'px';
+			f.style.height = size + 'px';
+			f.style.left = Math.random() * 100 + '%';
+			f.style.opacity = 0.6 + Math.random() * 0.4;
+			f.style.setProperty('--drift', ((Math.random() - 0.5) * 160) + 'px');
+			f.style.animationDuration = duration + 's';
+			f.style.animationDelay = delay + 's';
+
+			layer.appendChild(f);
+		}
+
+		document.body.appendChild(layer);
+		setTimeout(() => layer.remove(), (maxTime + 0.5) * 1000);
+	})();
+</script>

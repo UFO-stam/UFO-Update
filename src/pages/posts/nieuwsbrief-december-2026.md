@@ -147,4 +147,6 @@ Van 8 december tot en met 5 januari.
 
 <p class="cite">Door Maarten</p>
 
-Wat een geweldige nieuwsbrief om de decembermaand mee door te komen! Kwam je al helemaal in de sfeer door het thema van deze editie? Al je ideeën voor het nieuwe jaar mogen uiteraard in onze inbox ontvangen worden! Als we geen thema-ideeën ontvangen, dan wordt het thema van komende maand ‘Winterslaap’, want daar heb ik persoonlijk wel behoefte aan.
+Wat een geweldige nieuwsbrief om de decembermaand mee door te komen! Kwam je al helemaal in de sfeer door het thema van deze editie? Al je ideeën voor het nieuwe jaar mogen uiteraard in onze inbox ontvangen worden! Als we geen thema-ideeën ontvangen, dan wordt het thema van komende maand "Winterslaap", want daar heb ik persoonlijk wel behoefte aan.
+
+{% include "interactive/snow.njk" %}

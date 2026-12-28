@@ -1,0 +1,76 @@
+---
+title: Nieuwsbrief, Januari 2026
+description: Waar blijft de sneeuw?
+date: now
+last_updated: 2026-12-28
+authors:
+  - stijn
+type: nieuwsbrief
+---
+## Inleiding
+
+<p class="cite">Door Rosanne Wormgoor</p>
+
+## N=1, ...
+
+<p class="cite">Door Floris Meester</p>
+
+## Video
+
+<p class="cite">Door Stijn de Wit en Rosanne Wormgoor</p>
+
+## Wist je dat?
+
+<p class="cite">Door Rose Jansen</p>
+
+## Van kanon naar pen en papier
+
+#### Een geschiedenis van R.P.G.’s in het kort
+
+<p class="cite">Door Robe</p>
+
+Relatief recent, op het moment van schrijven, hebben we bij de U.F.O.-Stam kunnen genieten van een R.P.G. (Role Playing Game) opkomst, georganiseerd door Kayleigh en mijzelf. Maar wat is een R.P.G.? En waar komt het vandaan? Daar duiken we in dit artikel wat dieper op in. Voordat we echt beginnen, eerst de definitie. Een Role Playing Game is een spel waarin je een rol aanneemt die invloed heeft op jouw acties en mogelijkheden binnen het spel. Je speelt dus niet als jezelf, maar als een rol binnen het spel.
+
+**De oorsprong van de RPG**
+
+Om te beginnen met de basis, wat is een R.P.G.? Eerst een kleine geschiedenisles zodat ik uit kan leggen waar het vandaan komt. De eerste versie was Wargaming. Spelletjes ontwikkeld door legeraanvoerders om hun officieren tactiek te leren zonder mensenlevens op het spel te zetten. De eerste voorbeelden hiervoor stammen uit 1780 en werden gebruikt door Pruisische troepen om hun strategische vaardigheden te verbeteren. 
+
+In Wargames staat militaire accuraatheid voorop. Dit speelde je daarom ook niet gezellig op de kazerne, tijdens een rustige vrijdagavond met je vrienden, maar als een bloedserieus onderdeel van je officiersopleiding. Je moest vaak complexe berekeningen maken voor je manschappen, logistiek en later artillerie.
+
+**Van de kazerne naar de woonkamer**
+
+De eerste huis, tuin en keuken wargame was schaak en de vele varianten daarop, maar echte bordspellen kwamen pas later. In 1954 begonnen de eerste bordspel varianten eindelijk op de markt te komen, een van de eerste was *Braunstein,* een spel ontwikkeld door David Wesley. In *Braunstein* speel je in het fictieve Duitse dorp *Braunstein* met manschappen en bewapening uit de tijd van Napoleon.
+
+Vanuit *Braunstein* ontstonden ook de eerste Tabletop Roleplaying Games (T.T.R.P.G.'s). In het begin waren dit vooral nog Wargames, maar in 1971 veranderde dit toen *Chainmail* uitkwam. In *Chainmail* speelde je niet als ‘moderne’ soldaat, maar als ridder. Nog steeds veel cijfers en formules, maar al iets minder realisme.
+
+*Chainmail* was ontwikkeld door dezelfde spelontwerper die uiteindelijk in 1974 *Dungeons and Dragons* (*D&D*) zou gaan maken, Gary Gaygax. D&D is vandaag de dag de bekendste en meest gespeelde T.T.R.P.G. (zelfs bij de U.F.O.-Stam genieten we hier van tijd tot tijd van). In de verschillende edities van D&D zie je ook de evolutie van de R.P.G. Steeds minder een focus op extreem realisme, en steeds meer een middel om verhalen te vertellen en lol te hebben.
+
+**Van woonkamer naar je scherm**
+
+Met de digitalisering van alles konden R.P.G.’s natuurlijk niet achterblijven en al snel vonden ze hun weg naar de PC als Computer Role Playing Games (C.R.P.G.’s). Met de populariteit van *Dungeons and Dragons* werd dit spel namelijk al snel (illegaal) gedigitaliseerd door computerspellen als *dnd* en *Dungeons.* Een paar jaar later kwamen er ook oprechte R.P.G.’s uit voor de computer, genre definiërende spellen waren dan ook *Rogue* uit 1980, *Wizardy en Ultima* uit 1981.
+
+Vandaag de dag zijn R.P.G.’s niet meer weg te denken uit het digitale en fysieke speelveld, dus hopelijk heb je uit dit artikel iets opgestoken om met de volgende bordspelletjes borrel, D&D opkomst of misschien wel een volgende R.P.G. opkomst!
+
+- - -
+
+######  1 In het Nederlands noemen we dit een Krijgsspel.
+
+ 2 Fun fact: deze spellen waren op universiteiten ontwikkeld omdat daar makkelijker toegang was tot computers, maar ook omdat daar T.T.R.P.G spelende nerds studeerde die iets moesten met hun vrije tijd.
+
+######  3 Fun fact nummer twee: speciaal voor de ADHD gamers onder ons, hier komt het genre *roguelike* vandaan. Namelijk spellen die lijken op *Rogue*.
+
+
+
+## Puzzel
+
+<p class="cite">Door Maarten</p>
+
+## Verjaardagen
+
+<p class="cite">Door Maarten</p>
+
+## Agenda
+
+## Afsluiting
+
+<p class="cite">Door Maarten</p>

@@ -11,6 +11,16 @@ type: nieuwsbrief
 
 <p class="cite">Door Rosanne Wormgoor</p>
 
+Ik schrijf dit nog in 2026, maar wanneer jullie dit lezen, is het alweer 2027. Hopelijk hebben jullie allemaal een leuke jaarwisseling en fijne kerstdagen achter de rug! In deze nieuwsbrief komen verschillende leuke dingen voorbij: een stukje over R.P.G. van Robbe, wist-je-datjes van Rose, een video van Stijn en Rosanne waarin wordt teruggeblikt én vooruitgekeken, een N=1 van Floris en natuurlijk ook een puzzel, de verjaardagen, de agenda en een afsluiting.
+
+Wat hebben we de afgelopen tijd bij de U.F.O.'s gedaan? Op 1 december hadden we de R.P.G.-opkomst van Robbe en Kayleigh. Ik had geen idee wat dit precies inhield en, om eerlijk te zijn, weet ik dat nog steeds niet helemaal. Gelukkig legt Robbe in zijn artikel alles uit. Tijdens deze opkomst belandden we in een soort escaperoom en kregen we ook te maken met kunstmatige intelligentie.
+
+De week erop stond er een silent diner borrel op de planning. Iedereen moest zijn eigen drinken meenemen en vervolgens was het de bedoeling om in stilte spelletjes te spelen. Pas wanneer je drinken op was, mocht je weer praten. Voor de één ging dat een stuk sneller dan voor de ander...
+
+Op 15 december was het dan eindelijk zover: het jaarlijkse kerstdiner stond op de planning. Dit jaar werden we bij binnenkomst verrast met een tafelindeling en op ons naamkaartje stond een vraag die we aan andere mensen konden stellen. Daarnaast kregen we ook een menu waarop stond wat we allemaal te eten zouden krijgen. Als voorgerecht kregen we een soort toren van worst, kaas en groenten. Het hoofdgerecht bestond uit allerlei verschillende gerechten, waaronder nasi en bami, verschillende stukjes vlees, pastasalade, aardappelpuree en nog veel meer. Noem het maar op! Het toetje was verzorgd door de BakCie, die ook dit jaar weer voor een ruime keuze had gezorgd.
+
+De week erop was het allemaal wat rustiger, maar dat betekende natuurlijk niet dat er niets leuks op de planning stond. Er werd namelijk een gezellige borrel georganiseerd waarbij je moest proberen te raden welke 0.0-drankjes er werden geserveerd. Vervolgens mocht je zelf aan de slag om je eigen mocktail te maken én daar een passende naam bij te bedenken. Daarnaast werd tijdens deze borrel ook het jaarboek onthuld en was er natuurlijk de mogelijkheid om iets leuks in elkaars boek te schrijven.
+
 ## N=1, ...
 
 <p class="cite">Door Floris Meester</p>
@@ -27,7 +37,7 @@ type: nieuwsbrief
 
 #### Een geschiedenis van R.P.G.’s in het kort
 
-<p class="cite">Door Robe</p>
+<p class="cite">Door Robbe</p>
 
 Relatief recent, op het moment van schrijven, hebben we bij de U.F.O.-Stam kunnen genieten van een R.P.G. (Role Playing Game) opkomst, georganiseerd door Kayleigh en mijzelf. Maar wat is een R.P.G.? En waar komt het vandaan? Daar duiken we in dit artikel wat dieper op in. Voordat we echt beginnen, eerst de definitie. Een Role Playing Game is een spel waarin je een rol aanneemt die invloed heeft op jouw acties en mogelijkheden binnen het spel. Je speelt dus niet als jezelf, maar als een rol binnen het spel.
 
@@ -59,23 +69,15 @@ Vandaag de dag zijn R.P.G.’s niet meer weg te denken uit het digitale en fysie
 
 ######  3 Fun fact nummer twee: speciaal voor de ADHD gamers onder ons, hier komt het genre *roguelike* vandaan. Namelijk spellen die lijken op *Rogue*.
 
-
-
 ## Puzzel
 
 <p class="cite">Door Maarten</p>
-
-
 
 ## Verjaardagen
 
 <p class="cite">Door Maarten</p>
 
-
-
 ## Agenda
-
-
 
 ## Afsluiting
 

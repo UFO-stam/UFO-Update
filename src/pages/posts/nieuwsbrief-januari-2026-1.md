@@ -33,9 +33,15 @@ De week erop was het allemaal wat rustiger, maar dat betekende natuurlijk niet d
 
 <p class="cite">Door Stijn de Wit en Rosanne Wormgoor</p>
 
-## Wist je dat?
+## Wezens op t'Moederschip
 
 <p class="cite">Door Rose Jansen</p>
+
+Zoals velen van jullie inmiddels wel hebben gemerkt, heeft ’t Moederschip er wat nieuwe kasten bij. Want hoewel we het liefst doen alsof alleen wij hier rondlopen, zijn er inmiddels ook heel wat andere wezens te vinden. Er wordt flink geknutseld op ’t Moederschip. Gelukkig hebben we tot nu toe nog geen glitteroverlast gehad. Dat houden we graag zo! Naast onze vaste onderhuurders hebben we ook regelmatig incidentele verhuur. En dat is niet alleen goed voor de kas, maar levert ook een hoop bijzondere ontmoetingen en verhalen op:
+
+Zo is een geplande cantus ooit gestrand na maar liefst 19 e-mails en een hoop vage vragen met de verhuurcommissie, omdat er uiteindelijk toch te weinig aanmeldingen waren. Ook hadden we afgelopen jaar bijvoorbeeld het voetbalteam dat voor ons in het gebouw zaten die langskwamen. Zij lieten na afloop weten dat het gebouw nog precies zo was als ze het hadden achtergelaten... Na een gezellige avond vertrokken ze weer en hadden  het voor elkaar gekregen om met de muziekboxen de vensterbank te slopen. Maar met het achtergebleven bier hebben de bestuur 8.5 canctus kunnen sponseren! Maar niet alles loopt even soepel. Drie tot vier weken na een verhuur nog een berichtje over een vermist voorwerp? Dat is bij ons geen uitzondering! Blijkbaar duurt missen soms even. Technologie blijkt blijkbaar ook niet voor iedereen even vanzelfsprekend. We hebben namelijk regelmatig huurders gehad die onze app om de deur te openen toch wat ingewikkeld vonden. En de app zelf vind het moeilijk wanneer wij massaal op openen en sluiten blijven klikken. Een kleine digitale uitdaging voor alle betrokken partijen.
+
+Laat deze verhalen je vooral niet afschrikken! U.F.O.-leden mogen namelijk gratis gebruikmaken van ’t Moederschip, uiteraard afhankelijk van de beschikbaarheid, weet ons te vinden!
 
 ## Van kanon naar pen en papier
 

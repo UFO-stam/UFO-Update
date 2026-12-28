@@ -68,7 +68,6 @@ Wat wel nog een eervolle vermelding waard is, is dat een algoritme niet overeenk
 
 Afgelopen maand vond Winterkamp plaats. Het was een eindje rijden naar het hoge Noorden, want ze moesten helemaal in Groningen zijn voor het Martinistamfeest. Hieronder vind je een mooie compilatie van het kamp. Bedankt aan Rosanne voor het fotograferen en aan Stijn voor het maken van de video.
 
-\
 https://www.youtube.com/watch?v=rAQVyZXCoyk
 
 ![Foto collage Winterkamp](/uploads/collage-winterkamp.png "Foto collage Winterkamp")

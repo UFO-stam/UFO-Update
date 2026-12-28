@@ -1,5 +1,5 @@
 ---
-title: Nieuwsbrief, Januari 2026
+title: Nieuwsbrief, Januari 2027
 description: Waar blijft de sneeuw?
 date: now
 last_updated: 2026-12-28

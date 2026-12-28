@@ -65,11 +65,17 @@ Vandaag de dag zijn R.P.G.’s niet meer weg te denken uit het digitale en fysie
 
 <p class="cite">Door Maarten</p>
 
+
+
 ## Verjaardagen
 
 <p class="cite">Door Maarten</p>
 
+
+
 ## Agenda
+
+
 
 ## Afsluiting
 

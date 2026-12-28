@@ -15,15 +15,13 @@ Ik schrijf dit nog in 2026, maar wanneer jullie dit lezen, is het alweer 2027. H
 
 Wat hebben we de afgelopen tijd bij de U.F.O.'s gedaan? Op 1 december hadden we de R.P.G.-opkomst van Robbe en Kayleigh. Ik had geen idee wat dit precies inhield en, om eerlijk te zijn, weet ik dat nog steeds niet helemaal. Gelukkig legt Robbe in zijn artikel alles uit. Tijdens deze opkomst belandden we in een soort escaperoom en kregen we ook te maken met kunstmatige intelligentie.
 
-![]()
+![Silent diner borrel.](/uploads/dscn0249.jpg "Silent diner borrel.")
 
 De week erop stond er een silent diner borrel op de planning. Iedereen moest zijn eigen drinken meenemen en vervolgens was het de bedoeling om in stilte spelletjes te spelen. Pas wanneer je drinken op was, mocht je weer praten. Voor de één ging dat een stuk sneller dan voor de ander...
 
-![]()
-
 Op 15 december was het dan eindelijk zover: het jaarlijkse kerstdiner stond op de planning. Dit jaar werden we bij binnenkomst verrast met een tafelindeling en op ons naamkaartje stond een vraag die we aan andere mensen konden stellen. Daarnaast kregen we ook een menu waarop stond wat we allemaal te eten zouden krijgen. Als voorgerecht kregen we een soort toren van worst, kaas en groenten. Het hoofdgerecht bestond uit allerlei verschillende gerechten, waaronder nasi en bami, verschillende stukjes vlees, pastasalade, aardappelpuree en nog veel meer. Het toetje was verzorgd door de BakCie, die ook dit jaar weer voor een ruime keuze had gezorgd.
 
-![]()
+![Groepsfoto kerstdiner.](/uploads/a6306130.jpg "Groepsfoto kerstdiner.")
 
 De week erop was het allemaal wat rustiger, maar dat betekende natuurlijk niet dat er niets leuks op de planning stond. Er werd namelijk een gezellige borrel georganiseerd waarbij je moest proberen te raden welke 0.0-drankjes er werden geserveerd. Vervolgens mocht je zelf aan de slag om je eigen mocktail te maken én daar een passende naam bij te bedenken. Daarnaast werd tijdens deze borrel ook het jaarboek onthuld en was er natuurlijk de mogelijkheid om iets leuks in elkaars boek te schrijven.
 

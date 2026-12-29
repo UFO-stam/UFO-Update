@@ -25,9 +25,23 @@ Op 15 december was het dan eindelijk zover: het jaarlijkse kerstdiner stond op d
 
 De week erop was het allemaal wat rustiger, maar dat betekende natuurlijk niet dat er niets leuks op de planning stond. Er werd namelijk een gezellige borrel georganiseerd waarbij je moest proberen te raden welke 0.0-drankjes er werden geserveerd. Vervolgens mocht je zelf aan de slag om je eigen mocktail te maken én daar een passende naam bij te bedenken. Daarnaast werd tijdens deze borrel ook het jaarboek onthuld en was er natuurlijk de mogelijkheid om iets leuks in elkaars boek te schrijven.
 
-## N=1, ...
+## N=1, Umami
 
 <p class="cite">Door Floris Meester</p>
+
+*‘N=1’ is een opiniestuk waarin Floris zijn ongefilterde mening geeft over een onderwerp dat hem die periode na aan het hart ligt. De term ‘N=’ is de onderzoeksterm voor de steekproefgrootte en geeft binnen deze rubriek aan dat de uitslag gebaseerd is op de hersenspinsels van Floris. Er kunnen geen rechten aan de uitspraken worden ontleend, ik doe ook maar wat.*
+
+Vroeger was de wereld lekker overzichtelijk. Je had vier basissmaken: zoet, zout, zuur en bitter. We kregen er op de basisschool zelfs zo'n mooi tekeningetje van een tong bij waar precies op stond welk stukje wat proefde (wat achteraf trouwens ook onzin bleek te zijn). En toen, ineens, kwam er een vijfde smaak bij: umami. Hoe kan de mensheid duizenden jaren lang elke dag eten in z'n mond stoppen, en pas ruim een eeuw geleden denken: "Hoe zouden we deze smaak omschrijven?"
+
+We moeten hiervoor naar Japan, 1908. De scheikundige Kikunae Ikeda zat rustig zijn kommetje zeewierbouillon (dashi) te slurpen toen hij opmerkte dat die specifieke smaak niet in de bekende hokjes paste. In plaats van gewoon door te eten zoals een normaal mens, dook hij het lab in, isoleerde hieruit het stofje glutamaat en doopte de vijfde smaak om tot umami. Dit betekent letterlijk vertaald 'heerlijkheid'.
+
+Toch duurde het na die ontdekking nog bijna een eeuw voordat de westerse wetenschap zijn bevindingen echt serieus nam. Pas rond het jaar 2000, toen onderzoekers fysieke umami-receptoren op onze tong vonden, mocht het officieel in de boeken. Toch wisten we in het Westen de smaak al vaak te gebruiken in onze recepten. De oude Romeinen waren hier tweeduizend jaar geleden al volop mee bezig. Zij waren groot fan van *garum*, een gefermenteerde vissaus die ze overal overheen goten om hun gerechten dieper en hartiger te maken. En hoewel die vissaus bij ons grotendeels uit het keukenkastje is verdwenen, hebben we het principe gewoon klakkeloos geadopteerd. Denk maar aan de scheutjes Maggi in de soep, het verkruimelen van een bouillonblokje of het royaal strooien van Parmezaanse kaas over de pasta. We hadden er alleen nooit een wetenschappelijk woord voor, dus noemden we dat eeuwenoude Romeinse trucje maar gewoon 'lekker' of 'hartig'.
+
+En het verhaal kan alleen een goede wending hebben als we wit poeder erbij kunnen betrekken. De heer Ikeda bracht zijn ontdekking destijds op de markt in de vorm van wit poeder, genaamd mononatriumglutamaat (MSG). Soms ook wel bekend als Ve-tsin, of het gevreesde E-nummer E621. In de jaren '60 en '70 ontstond er in het Westen massale paniek over het 'Chinees-restaurantsyndroom'. Mensen waren ervan overtuigd dat ze spontaan barstende koppijn kregen van een bak bami met MSG. Het is natuurlijk vreemd dat we ondertussen zonder enige moeite zakken Doritos leegvreten, alles bedelven onder een laag Aromat en flink wat scheuten Maggi in de soep gooien. Wat zit daar precies in? Exact hetzelfde stofje. Zelfs een rijpe tomaat of een stuk oude kaas zit er stijf van.
+
+Uiteindelijk blijft het een fascinerend idee dat we duizenden jaren lang hebben gegeten zonder precies te weten wat onze eigen tong allemaal registreerde. Smaak is kennelijk toch een stuk ingewikkelder dan dat simpele tekeningetje van de basisschool deed vermoeden. Wie weet ontdekken we ooit nog eens een zesde of zevende (haha) basissmaak die nu nog onder de radar blijft. Tot die tijd blijft het belangrijkste vooral gewoon dat het lekker is.
+
+
 
 ## Video
 

@@ -101,8 +101,25 @@ Vandaag de dag zijn R.P.G.’s niet meer weg te denken uit het digitale en fysie
 
 <p class="cite">Door Maarten</p>
 
+Een rustige start van het nieuwe jaar voor de taartbakkers onder ons. 
+Volgens onze verjaardagenlijst is er deze periode helemaal niemand jarig! Sta jij wel in januari (of begin februari) in de spotlight, maar heb je het formulier nog niet ingevuld? [Vul hem alsnog even in](https://docs.google.com/forms/d/e/1FAIpQLSfEK4fTEonw9tIHpzYW1MJZRg95BzzFss56eP1IhTIqy790oQ/viewform?usp=dialog), dan zetten we je er volgend jaar gewoon bij!
+
 ## Agenda
+
+Van 5 januari tot en met 2 februari.
+
+| **Datum** | **Welke stam** | **Wat gaan we doen?** |
+| --------- | -------------- | --------------------- |
+| 5 jan     | Student/Alumni | KOTS borrel           |
+| 12 jan    | Student        | Record opkomst        |
+| 14 jan    | Alumni         | Taskmaster            |
+| 19 jan    | Student/Alumni | Decharge AV           |
+| 26 jan    | Student        | Bouw een bank opkomst |
+| 30 jan    | Alumni         | Cantus                |
+| 2 feb     | Student/Alumni | Cowboy borrel         |
 
 ## Afsluiting
 
 <p class="cite">Door Maarten</p>
+
+Wat een lekkere nieuwsbrief om 2027 mee af te trappen! Hopelijk ben je de feestdagen goed doorgekomen en heb je weer volop energie voor het nieuwe jaar. Heb je een briljant thema-idee of een leuk stukje voor de volgende editie? Stuur het vooral naar onze inbox! Anders verzinnen wij natuurlijk gewoon weer zelf wat.

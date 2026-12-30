@@ -122,4 +122,4 @@ Van 5 januari tot en met 2 februari.
 
 <p class="cite">Door Maarten</p>
 
-Wat een lekkere nieuwsbrief om 2027 mee af te trappen! Hopelijk ben je de feestdagen goed doorgekomen en heb je weer volop energie voor het nieuwe jaar. Heb je een briljant thema-idee of een leuk stukje voor de volgende editie? Stuur het vooral naar onze inbox! Anders verzinnen wij natuurlijk gewoon weer zelf wat.
+Wat een lekkere nieuwsbrief om 2027 mee af te trappen! Hopelijk ben je de feestdagen goed doorgekomen en heb je weer volop energie voor het nieuwe jaar. Heb je een briljant themaidee of een leuk stukje voor de volgende editie? Stuur het vooral naar onze inbox! Anders verzinnen wij natuurlijk gewoon weer zelf wat.

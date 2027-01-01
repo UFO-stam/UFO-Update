@@ -41,11 +41,13 @@ En het verhaal kan alleen een goede wending hebben als we wit poeder erbij kunne
 
 Uiteindelijk blijft het een fascinerend idee dat we duizenden jaren lang hebben gegeten zonder precies te weten wat onze eigen tong allemaal registreerde. Smaak is kennelijk toch een stuk ingewikkelder dan dat simpele tekeningetje van de basisschool deed vermoeden. Wie weet ontdekken we ooit nog eens een zesde of zevende (haha) basissmaak die nu nog onder de radar blijft. Tot die tijd blijft het belangrijkste vooral gewoon dat het lekker is.
 
-
-
-## Video
+## **2026 door de ogen van de U.F.O.'s**
 
 <p class="cite">Door Stijn de Wit en Rosanne Wormgoor</p>
+
+2026 is alweer voorbij! Een mooi moment om even terug te blikken én vooruit te kijken. Wat was het leukste moment van afgelopen jaar? Hoe waren de feestdagen en waar kijken de U.F.O.'s naar uit in 2027? We gingen op pad en vroegen het ze zelf!
+
+https://www.youtube.com/watch?v=Jjs82stDIiA
 
 ## Wezens op t'Moederschip
 
